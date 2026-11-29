@@ -1,1 +1,1 @@
-# AdHalo: Block Ads, Pop-ups & Trackers
+# AdHalo Ad Blocker: Block Pop-ups & Trackers
