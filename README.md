@@ -1,1 +1,1 @@
-# kavach-ad-blocker
+# AdHalo: Block Ads, Pop-ups & Trackers
