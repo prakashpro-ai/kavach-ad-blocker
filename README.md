@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/readme/banner.jpg" alt="AdHalo Ad Blocker: Ads gone. Web glows." width="100%">
+  <img src="docs/readme-banner.jpg" alt="AdHalo Ad Blocker: Ads gone. Web glows." width="100%">
 </p>
 
 <p align="center">
@@ -23,13 +23,13 @@
 <br>
 
 <p align="center">
-  <img src="docs/readme/features.jpg" alt="AdHalo features" width="100%">
+  <img src="docs/readme-features.jpg" alt="AdHalo features" width="100%">
 </p>
 
 <br>
 
 <p align="center">
-  <img src="docs/readme/showcase.jpg" alt="AdHalo popup and a clean page" width="100%">
+  <img src="docs/readme-showcase.jpg" alt="AdHalo popup and a clean page" width="100%">
 </p>
 
 ## ✨ Features
